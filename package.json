@@ -4,7 +4,9 @@
   "description": "Playwright scraper for a single MSI US Store product detail page",
   "main": "src/scrape.js",
   "scripts": {
-    "scrape": "node src/scrape.js"
+    "scrape": "node src/scrape.js",
+    "start": "node src/server.js",
+    "preview": "node src/server.js"
   },
   "keywords": [
     "playwright",
