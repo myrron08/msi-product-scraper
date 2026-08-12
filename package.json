@@ -1,12 +1,10 @@
 {
   "name": "msi-product-scraper",
   "version": "1.0.0",
-  "description": "Playwright scraper for a single MSI US Store product detail page",
+  "description": "Playwright scraper for one MSI US Store product page",
   "main": "src/scrape.js",
   "scripts": {
-    "scrape": "node src/scrape.js",
-    "start": "node src/server.js",
-    "preview": "node src/server.js"
+    "scrape": "node src/scrape.js"
   },
   "keywords": [
     "playwright",
@@ -14,7 +12,6 @@
     "msi"
   ],
   "license": "MIT",
-  "type": "commonjs",
   "dependencies": {
     "playwright": "^1.49.0"
   },

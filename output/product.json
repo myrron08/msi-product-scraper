@@ -24,12 +24,12 @@
   "availability": "in_stock",
   "image_url": "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-1-1024x1024.png",
   "additional_image_urls": [
-    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-2-1024x1024.png",
     "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-3-1024x1024.png",
     "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-4-1024x1024.png",
     "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-5-1024x1024.png",
     "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-6-1024x1024.png",
-    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-7-1024x1024.png"
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-7-1024x1024.png",
+    "https://asset-us-store.msi.com/image/cache/catalog/Pd_page/Motherboard/2024/Z890TOMAHAWKWIFI/Z890TOMAHAWKWIFI-2-1024x1024.png"
   ],
   "specs": [
     {
@@ -62,7 +62,7 @@
     },
     {
       "name": "Memory",
-      "value": "4x DDR5 UDIMM, Maximum Memory Capacity 256GB\nMemory Support 9200 - 6400 (OC) MT/s / 6400 - 4800 (JEDEC) MT/s\nMax. overclocking frequency:\n1DPC 1R Max speed up to 9200+ MT/s\n1DPC 2R Max speed up to 7200+ MT/s\n2DPC 1R Max speed up to 4800+ MT/s\n2DPC 2R Max speed up to 4800+ MT/s\n\nSupports Intel® POR Speed and JEDEC Speed\nSupports Memory Overclocking and Intel® XMP 3.0\nSupports Dual-Controller Dual-Channel mode\nSupports Non-ECC, Un-buffered memory\nSupports CUDIMM"
+      "value": "4x DDR5 UDIMM, Maximum Memory Capacity 256GB\nMemory Support 9200 - 6400 (OC) MT/s / 6400 - 4800 (JEDEC) MT/s\nMax. overclocking frequency:\n1DPC 1R Max speed up to 9200+ MT/s\n1DPC 2R Max speed up to 7200+ MT/s\n2DPC 1R Max speed up to 4800+ MT/s\n2DPC 2R Max speed up to 4800+ MT/s\nSupports Intel® POR Speed and JEDEC Speed\nSupports Memory Overclocking and Intel® XMP 3.0\nSupports Dual-Controller Dual-Channel mode\nSupports Non-ECC, Un-buffered memory\nSupports CUDIMM"
     },
     {
       "name": "LAN",
@@ -85,5 +85,5 @@
   "review_count": 3,
   "gtin": null,
   "mpn": "MAG Z890 TOMAHAWK WIFI",
-  "scraped_at": "2026-08-12T11:12:44.958Z"
+  "scraped_at": "2026-08-12T11:17:07.071Z"
 }

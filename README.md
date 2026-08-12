@@ -1,11 +1,10 @@
 # MSI product scraper
 
-Small Playwright scraper for one MSI product page.
+Playwright scraper for one MSI US Store product page.
 
-Page:
 https://us-store.msi.com/Motherboards/Intel-Platform-Motherboard/INTEL-Z890/MAG-Z890-TOMAHAWK-WIFI
 
-It opens the page, grabs the product info from the DOM, cleans it up a bit, and saves everything to `output/product.json`.
+Opens the live page, pulls the fields from the DOM, normalizes them, and writes `output/product.json`.
 
 ## Run
 
@@ -15,34 +14,32 @@ npx playwright install chromium
 npm run scrape
 ```
 
-After that you should see `output/product.json`.
+That should create / overwrite `output/product.json`.
 
-If Chromium install fails on older macOS, just install Google Chrome and run `npm run scrape` anyway — the script will try system Chrome as a fallback.
+If Chromium install fails (happens on some older macOS versions), install Google Chrome and run `npm run scrape` anyway — the script falls back to system Chrome.
 
-Optional local preview:
+## What I looked at on the page
 
-```bash
-npm start
-```
+No JSON-LD on this product page, so everything comes from the HTML:
 
-Then open http://127.0.0.1:3000
+- breadcrumbs → title + category path
+- `#prices-wrapper` / `#prices-new` → price + stock text
+- `input[name="product_id"]` → item id
+- `#description-list` → feature bullets
+- `img.product-detail-thumb-bto` (+ `popup_img`) → gallery
+- DETAIL SPECIFICATION table → specs / mpn
+- `#average-rating-info` → rating like `4.7 (3)`
 
-## What’s in the JSON
+There’s also a cookie banner (`#ccc-notify-accept`) that can sit on top, so the scraper tries to dismiss it before reading.
 
-- `url`, `item_id`, `title`, `brand`
-- `product_category` + `category_tree` from breadcrumbs
-- `description`
-- `price` / `sale_price` as numbers (or `null`)
-- `availability`: `in_stock` | `out_of_stock` | `pre_order` | `null`
-- `image_url` + `additional_image_urls`
-- `specs` as `{ name, value }`
-- `star_rating`, `review_count`
-- `gtin`, `mpn` (null if the page doesn’t show them)
-- `scraped_at` in ISO format
+## Output
 
-Empty values are `null`. Lists stay as `[]` when nothing is found. Nothing is hardcoded except the target URL.
+Fields match the task schema. Missing values are `null`, list fields stay as `[]`.
+Prices like `$259.99` become numbers. Availability is mapped to `in_stock` / `out_of_stock` / `pre_order`.
 
-## Project structure
+Only the target URL is hardcoded.
+
+## Structure
 
 ```text
 msi-product-scraper/
@@ -50,5 +47,3 @@ msi-product-scraper/
   src/scrape.js
   output/product.json
 ```
-
-There’s also a tiny optional preview under `public/` + `src/server.js`.
