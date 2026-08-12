@@ -1,0 +1,10 @@
+node_modules/
+.playwright/
+playwright/.cache/
+tmp/
+.DS_Store
+.env
+.env.*
+*.log
+.idea/
+.vscode/
